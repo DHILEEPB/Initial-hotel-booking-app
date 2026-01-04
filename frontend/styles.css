@@ -1,0 +1,12 @@
+body {
+  font-family: 'Playfair Display', serif;
+  background: #f4efe8;
+  color: #2e2e2e;
+}
+
+.hotel-card {
+  background: white;
+  padding: 20px;
+  margin: 15px;
+  border: 1px solid #ddd;
+}
